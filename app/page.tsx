@@ -45,15 +45,15 @@ export default function Home() {
     {
       title_ceremony: "Haldi and Mehndi",
       image: "/assets/haldi.webp",
-      venue_address: <>Sunday, February 6th 2027<br />  Ramada Hotel  <br /> Lucknow, Khambhar Khera, U.P<br /> 12:00 pm Onwards</>,
-      link: "https://maps.app.goo.gl/diwpsFwWqM1JhtyK9",
+      venue_address: <>Sunday, February 6th 2027<br />  Ramada Hotel  <br />Lucknow Rd, Junab Ganj, Lucknow, U.P<br /> 12:00 pm Onwards</>,
+      link: "https://maps.app.goo.gl/ez2iTWd28mHctJSs7",
     },
 
     {
       title_ceremony: "Sangeet",
       image: "/assets/sangeet.webp",
-      venue_address: <>Sunday, February 6th 2027<br />  Ramada Hotel  <br /> Lucknow, Khambhar Khera, U.P<br /> 8:00 pm Onwards</>,
-      link: "https://maps.app.goo.gl/diwpsFwWqM1JhtyK9",
+      venue_address: <>Sunday, February 6th 2027<br />  Ramada Hotel  <br />Lucknow Rd, Junab Ganj, Lucknow, U.P<br /> 8:00 pm Onwards</>,
+      link: "https://maps.app.goo.gl/ez2iTWd28mHctJSs7",
     },
 
     // {
