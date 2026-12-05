@@ -141,7 +141,7 @@ export default function CoupleMessage() {
               <h2 className="text-2xl md:text-2xl lg:text-[40px] text-center text-[#15528A] lg:leading-tight jacques-francois pt-15">
           #Aggukijaggu
         </h2>
-            <h2 className="font-cormorant-upright font-semibold text-center text-3xl md:text-4xl lg:text-[64px] text-[#15528A] md:leading-8 lg:leading-12 leading-normal pt-3">
+            <h2 className="font-cormorant-upright font-semibold text-center text-3xl md:text-4xl lg:text-[64px] text-[#15528A] md:leading-8 lg:leading-12 leading-normal pt-6">
               Looking forward to <br className="hidden md:block" /> seeing you
             </h2>
 
