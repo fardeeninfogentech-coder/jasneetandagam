@@ -45,14 +45,14 @@ export default function Home() {
     {
       title_ceremony: "Haldi and Mehndi",
       image: "/assets/haldi.webp",
-      venue_address: <>Sunday, February 6th 2027<br />  Ramada Hotel  <br />Lucknow Rd, Junab Ganj, Lucknow, U.P<br /> 12:00 pm Onwards</>,
+      venue_address: <>Saturday, February 6th 2027<br />  Ramada Hotel  <br />Lucknow Rd, Junab Ganj, Lucknow, U.P<br /> 12:00 pm Onwards</>,
       link: "https://maps.app.goo.gl/ez2iTWd28mHctJSs7",
     },
 
     {
       title_ceremony: "Sangeet",
       image: "/assets/sangeet.webp",
-      venue_address: <>Sunday, February 6th 2027<br />  Ramada Hotel  <br />Lucknow Rd, Junab Ganj, Lucknow, U.P<br /> 8:00 pm Onwards</>,
+      venue_address: <>Saturday, February 6th 2027<br />  Ramada Hotel  <br />Lucknow Rd, Junab Ganj, Lucknow, U.P<br /> 8:00 pm Onwards</>,
       link: "https://maps.app.goo.gl/ez2iTWd28mHctJSs7",
     },
 
@@ -73,7 +73,7 @@ export default function Home() {
     {
       title_ceremony: "Anand Karaj",
       image: "/assets/anand_amul.png",
-      venue_address: <>Monday, February 7th 2027<br />Aashiyana Gurudwara<br />1, near of Gurudwara Road, <br />behind  petrol pump, Sector M, <br />Ashiyana, Lucknow, U.P <br />  10:30 am Onwards</>,
+      venue_address: <>Sunday, February 7th 2027<br />Aashiyana Gurudwara<br />1, near of Gurudwara Road, <br />behind  petrol pump, Sector M, <br />Ashiyana, Lucknow, U.P <br />  10:30 am Onwards</>,
       link: "https://maps.app.goo.gl/1Mqf5hy3Ur43q4ry6",
 
     },
@@ -205,7 +205,7 @@ export default function Home() {
             </h2>
 
             <p className="text-[#15528A] font-playfair-display text-[17px] md:text-xl lg:text-3xl mt-4">
-              D/O <br /> Sd. Manjeet Sigh Kohli and Sdn. Paramjeet Kaur
+              D/O <br /> Sd. Manjeet Singh Kohli and Sdn. Paramjeet Kaur
             </p>
 
             <h2 className="text-[#15528A] font-playfair-display text-center mt-4 text-4xl md:text-6xl lg:text-[100px] leading-tight font-medium">
