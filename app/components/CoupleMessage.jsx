@@ -133,9 +133,14 @@ export default function CoupleMessage() {
           Explore the atmosphere, floral styling, and curated colour stories
           crafted for each chapter of our celebration.
         </h2>
+
+       
         <Wardrobe />
         <div className="flex justify-center md:justify-end md:mt-2 md:pr-5 lg:pr-10 3xl:pr-30">
           <div className="">
+              <h2 className="text-[17px] md:text-xl lg:text-[32px] text-center text-[#15528A] lg:leading-tight jacques-francois">
+          #Aggukijaggu
+        </h2>
             <h2 className="font-cormorant-upright font-semibold text-center text-3xl md:text-4xl lg:text-[64px] text-[#15528A] pt-15 md:leading-8 lg:leading-12 leading-normal">
               Looking forward to <br className="hidden md:block" /> seeing you
             </h2>
